@@ -13,15 +13,15 @@ dependencies:
   firebase_core: 5.1.0
   firebase_messaging: 17.0.1
   flutter_secure_storage: 11.2.0
-  http: 1.6.0
+  http: 1.7.0
   image_picker: 1.2.4
   intl: 0.20.3
   path: 1.9.1
   path_provider: 2.1.6
-  provider: 6.1.5+1
-  sqflite_common: 2.5.17
+  provider: 6.1.6
+  sqflite_common: 2.5.19
   sqflite_sqlcipher: 3.4.1
-  uuid: 4.6.0
+  uuid: 4.7.0
   workmanager: 0.10.10
 
 # Pinned to releases at least two weeks old (newer ones have not had time for problems to surface).
@@ -37,7 +37,7 @@ dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: 6.0.0
-  sqflite_common_ffi: 2.4.7
+  sqflite_common_ffi: 2.4.8
 
 flutter:
   uses-material-design: true
